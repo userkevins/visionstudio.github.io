@@ -1,0 +1,614 @@
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+html {
+    font-family: Arial, sans-serif;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.431), rgba(255, 255, 255, 0.733)),
+        url("images/pozadi.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    color: #000;
+}
+
+main h1 {
+    font-size: 40px;
+}
+
+main h2 {
+    font-size: 30px;
+}
+
+main p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+#nav ul {
+    z-index: 200;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    font-size: 22px;
+    background: linear-gradient(
+        rgba(100, 165, 195, 1) 0%,
+        rgba(115, 185, 215, 1) 50%,
+        rgba(140, 205, 230, 1) 100%
+    );
+    overflow: hidden;
+}
+
+#nav a {
+    color: #011015;
+    padding: 22px 25px;
+    display: block;
+    transition: 0.5s;
+    text-align: center;
+}
+
+#nav a:hover {
+    color: rgb(160, 227, 238);
+}
+
+#nav li {
+    float: left;
+}
+
+#logo img {
+    height: 32px;
+    vertical-align: top;
+    margin-top: -3px;
+    margin-right: -5px;
+}
+
+main {
+    padding-top: 85px;
+}
+
+.uvod-stranka {
+    text-align: center;
+    padding: 20px;
+}
+
+.uvod-stranka h1 {
+    font-size: 40px;
+    margin: 0 0 20px;
+}
+
+.uvod-stranka p {
+    max-width: 900px;
+    width: 100%;
+    margin: 20px auto;
+    text-align: justify;
+}
+
+#image {
+    max-width: 900px;
+    width: 100%;
+    margin: 30px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.a-img {
+    width: calc(33.333% - 10px);
+    max-width: 290px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.a-img:hover {
+    transform: scale(1.05);
+}
+
+#noha {
+    margin-top: 80px;
+    text-align: left;
+    font-size: 16px;
+    width: 100%;
+    min-height: 120px;
+    background: linear-gradient(
+        rgba(190, 225, 245, 1) 0%,
+        rgba(140, 195, 220, 1) 50%,
+        rgba(100, 165, 195, 1) 100%
+    );
+    padding: 30px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    column-gap: 0;
+    row-gap: 0;
+}
+
+.footer-sloupec {
+    padding-left: 10%;
+}
+
+.footer-sloupec a {
+    color: inherit;
+    font-weight: normal;
+}
+
+.footer-sloupec a:hover,
+#noha a:hover {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer-icon {
+    width: 13px;
+}
+
+.popup {
+    position: fixed;
+    background-color: #435359;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    z-index: 1000;
+    transform: translate(-50%, -100%);
+}
+
+.nabidka {
+    padding-top: 50px;
+}
+
+.photo-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 50px auto;
+    max-width: 1200px;
+    gap: 20px;
+    padding-bottom: 60px;
+}
+
+.photo-layout .text-content {
+    flex: 1;
+    color: #000;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.photo-layout .photo-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex: 1;
+    justify-content: center;
+}
+
+.photo-layout .photo-container img {
+    width: 48%;
+    height: auto;
+    border-radius: 10px;
+    border: solid 1px rgba(255, 255, 255, 0.5);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.photo-layout .photo-container img:nth-child(2) {
+    margin-top: 40px;
+    margin-bottom: -40px;
+}
+
+#nav img,
+#noha img {
+    box-shadow: none;
+    filter: none;
+    border: none;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out forwards;
+    opacity: 0;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.3s ease-in-out;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.gallery img:nth-child(1) { animation-delay: 0s; }
+.gallery img:nth-child(2) { animation-delay: 0.2s; }
+.gallery img:nth-child(3) { animation-delay: 0.4s; }
+.gallery img:nth-child(4) { animation-delay: 0.6s; }
+.gallery img:nth-child(5) { animation-delay: 0.8s; }
+.gallery img:nth-child(6) { animation-delay: 1s; }
+.gallery img:nth-child(7) { animation-delay: 1.2s; }
+.gallery img:nth-child(8) { animation-delay: 1.4s; }
+.gallery img:nth-child(9) { animation-delay: 1.6s; }
+.gallery img:nth-child(10) { animation-delay: 1.8s; }
+.gallery img:nth-child(11) { animation-delay: 2s; }
+.gallery img:nth-child(12) { animation-delay: 2.2s; }
+.gallery img:nth-child(13) { animation-delay: 2.4s; }
+.gallery img:nth-child(14) { animation-delay: 2.6s; }
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fullscreen-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+.fullscreen-overlay img {
+    max-width: 90%;
+    max-height: 90%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(255, 255, 255, 0.5);
+}
+
+.kontakt-uvod p {
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.kontakt-uvod img {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 20px auto;
+}
+
+.kontakt-adresa p {
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: center;
+
+}
+
+#form2 {
+    width: 100%;
+    max-width: 900px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 10px auto;
+    filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.25));
+}
+
+#form2 input:not([type="checkbox"]),
+#form2 textarea,
+#form2 select {
+    width: 100%;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    border: 0;
+    border-radius: 3px;
+}
+
+#formular_nazev,
+#formular_email {
+    height: 60px;
+}
+
+#formular_telefon,
+#formular_sluzby {
+    height: 55px;
+}
+
+#formular_poznamky {
+    height: 150px;
+    resize: vertical;
+}
+
+#grid {
+    grid-area: 1 / 1 / 2 / 3;
+}
+
+#grid2 {
+    grid-area: 1 / 3 / 2 / 5;
+}
+
+#grid3 {
+    grid-area: 2 / 1 / 3 / 5;
+}
+
+#grid4 {
+    grid-area: 3 / 1 / 4 / 5;
+}
+
+#grid5 {
+    grid-area: 4 / 1 / 5 / 5;
+}
+
+#grid6 {
+    grid-area: 5 / 1 / 6 / 5;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.kontakt-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    font-size: 20px;
+    line-height: 1.6;
+    position: relative;
+}
+
+.kontakt-checkbox input[type="checkbox"] {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    border: 2px solid white;
+    background-color: white;
+    border-radius: 6px;
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s;
+    transform: scale(1.3);
+    margin: 1 10px 0 0;
+}
+
+.kontakt-checkbox input[type="checkbox"]:checked {
+    background-color: rgb(47, 126, 155);
+    border-color: rgb(47, 126, 155);
+}
+
+.kontakt-checkbox input[type="checkbox"]::after {
+    content: '✔';
+    font-size: 16px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+
+.kontakt-checkbox input[type="checkbox"]:checked::after {
+    display: block;
+}
+
+#formular_Odeslat {
+    background-color: #4aaccf;
+    border: 0;
+    margin: 0 auto;
+    width: 160px;
+    height: 70px;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.7));
+    align-self: center;
+    cursor: pointer;
+}
+
+#formular_Odeslat:hover {
+    background-color: #358eae;
+}
+
+.partneri-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 185px;
+    width: 100%;
+    margin: 60px auto;
+}
+
+.partner-logo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: block;
+    transition: transform 0.3s ease;
+    border: 4px solid white;
+}
+
+.partner-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.partner-logo:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    #nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        position: relative;
+    }
+
+    #nav li {
+        float: none;
+    }
+
+    #nav a {
+        padding: 12px 10px;
+        font-size: 15px;
+    }
+
+    #logo img {
+        height: 25px;
+    }
+
+    main {
+        padding-top: 20px;
+    }
+
+    main h1,
+    .uvod-stranka h1 {
+        font-size: 30px;
+    }
+
+    main h2 {
+        font-size: 24px;
+    }
+
+    main p {
+        font-size: 16px;
+    }
+
+    .uvod-stranka {
+        padding: 15px;
+    }
+
+    #image {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .a-img {
+        width: 100%;
+        max-width: 400px;
+    }
+    .photo-layout {
+        flex-direction: column;
+        margin: 20px auto;
+        padding: 0 15px 30px;
+    }
+
+    .photo-layout .photo-container {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .photo-layout .photo-container img {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .photo-layout .photo-container img:nth-child(2) {
+        margin: 0;
+    }
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .gallery img {
+        height: 180px;
+    }
+    .partneri-grid {
+        flex-wrap: wrap;
+        gap: 30px;
+        margin: 30px auto;
+    }
+
+    .partner-logo {
+        width: 130px;
+        height: 130px;
+    }
+    #form2 {
+        grid-template-columns: 1fr;
+        width: calc(100% - 30px);
+    }
+
+    #grid,
+    #grid2,
+    #grid3,
+    #grid4,
+    #grid5,
+    #grid6 {
+        grid-area: auto;
+    }
+
+    #grid6 {
+        align-items: flex-start;
+    }
+
+    #formular_Odeslat {
+        align-self: center;
+    }
+    #noha {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 25px 15px;
+    }
+
+    .footer-sloupec {
+        padding-left: 0;
+        text-align: center;
+    }
+}
+@media (max-width: 480px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 250px;
+    }
+
+    #nav a {
+        font-size: 13px;
+        padding: 10px 7px;
+    }
+}

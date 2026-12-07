@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <title>VISION STUDIO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+    <div id="nav">
+        <ul id="ulala">
+            <li id="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Logo">
+                </a>
+            </li>
+            <li><a href="index.html">O nás</a></li>
+            <li><a href="nabidka.html">Nabídka</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="partneri.html">Partneři</a></li>
+        </ul>
+    </div>
+
+    <main>
+            <div class="uvod-stranka">
+                <h1>Kontaktujte nás!</h1>
+
+                <p>
+                    Jsme tu pro vás – ať už máte zájem o naše služby,
+                    potřebujete poradit nebo se jen chcete na něco zeptat.
+                    Můžete nás kontaktovat pomocí informací uvedených níže
+                    nebo nám jednoduše napsat přes formulář.
+                </p>
+
+                <img src="images/mapa.png" alt="Mapa umístění VISION STUDIO">
+            </div>
+
+            <div class="kontakt-adresa">
+                <p>
+                    VISION STUDIO - Reálná 111, Praha 9<br>
+                    Volejte na: +420 752 992 539
+                </p>
+            </div>
+
+            <div class="uvod-stranka">
+                <h2>Napište nám!</h2>
+            </div>
+
+            <form
+                id="form2"
+                action="https://formsubmit.co/davidroubicekcz@gmail.com"
+                method="POST"
+            >
+
+                <input type="hidden" name="_subject" value="Nová zpráva z kontaktního formuláře">
+                <input type="hidden" name="_template" value="table">
+
+                <div id="grid">
+                    <input
+                        type="text"
+                        id="formular_nazev"
+                        name="Jméno"
+                        placeholder="Jméno/Název firmy"
+                        required
+                    >
+                </div>
+
+                <div id="grid2">
+                    <input
+                        type="email"
+                        id="formular_email"
+                        name="E-mail"
+                        placeholder="E-mail"
+                        required
+                    >
+                </div>
+
+                <div id="grid3">
+                    <input
+                        type="tel"
+                        id="formular_telefon"
+                        name="Telefon"
+                        placeholder="Telefonní číslo"
+                    >
+                </div>
+
+                <div id="grid4">
+                    <input
+                        type="text"
+                        id="formular_sluzby"
+                        name="Služba"
+                        placeholder="O jakou službu máte zájem?"
+                    >
+                </div>
+
+                <div id="grid5">
+                    <textarea
+                        id="formular_poznamky"
+                        name="Zpráva"
+                        placeholder="Poznámky"
+                        required
+                    ></textarea>
+                </div>
+
+                <div id="grid6">
+
+                    <label class="kontakt-checkbox">
+                        <input type="checkbox" name="Kalkulačka" value="Ano">
+                        Cenová kalkulačka
+                    </label>
+
+                    <button id="formular_Odeslat" type="submit">
+                        Odeslat
+                    </button>
+
+                </div>
+
+            </form>
+
+    </main>
+
+    <footer>
+        <div id="noha">
+
+            <div class="footer-sloupec">
+                © VISION STUDIO 2026<br>
+                <img src="icons/email.png" alt="" class="footer-icon">
+                <a onclick="cislo('info@userkevins.com', event)">info@userkevins.com</a>
+            </div>
+
+            <div class="footer-sloupec">
+                <img src="icons/phone.png" alt="" class="footer-icon">
+                <a onclick="cislo('+420 752 992 539', event)">+420 752 992 539</a><br>
+
+                <img src="icons/location.png" alt="" class="footer-icon">
+                Reálná 111, Praha 9
+            </div>
+
+            <div class="footer-sloupec">
+                <a href="https://www.instagram.com/userkevins/" target="_blank">
+                    <img src="icons/instagram.png" alt="" class="footer-icon">vision_studio
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

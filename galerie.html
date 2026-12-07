@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <title>VISION STUDIO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+    <div id="nav">
+        <ul id="ulala">
+            <li id="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Logo">
+                </a>
+            </li>
+            <li><a href="index.html">O nás</a></li>
+            <li><a href="nabidka.html">Nabídka</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="partneri.html">Partneři</a></li>
+        </ul>
+    </div>
+    
+    <main>
+
+    <div class="uvod-stranka">
+
+        <h1>Galerie</h1>
+
+        <p>
+            Objevte zachycené momenty – každý snímek vypráví svůj vlastní příběh.
+        </p>
+
+        <p>
+            V naší galerii najdete výběr fotografií či videí, které zachycují jedinečné momenty, atmosféru událostí, krásu detailu a mnoho víc. Prohlédněte si, čeho jsme schopni dokázat.
+        </p>
+
+        <div class="gallery">
+            <img src="images/furry1.JPG" alt="Fotografie 1" onclick="openFullscreen(this)">
+            <img src="images/furry2.JPG" alt="Fotografie 2" onclick="openFullscreen(this)">
+            <img src="images/furry3.JPG" alt="Fotografie 3" onclick="openFullscreen(this)">
+            <img src="images/furry4.JPG" alt="Fotografie 4" onclick="openFullscreen(this)">
+            <img src="images/furry5.JPG" alt="Fotografie 5" onclick="openFullscreen(this)">
+            <img src="images/furry6.JPG" alt="Fotografie 6" onclick="openFullscreen(this)">
+            <img src="images/furry7.JPG" alt="Fotografie 7" onclick="openFullscreen(this)">
+            <img src="images/furry8.JPG" alt="Fotografie 8" onclick="openFullscreen(this)">
+            <img src="images/furry9.JPG" alt="Fotografie 9" onclick="openFullscreen(this)">
+            <img src="images/furry10.JPG" alt="Fotografie 10" onclick="openFullscreen(this)">
+            <img src="images/furry11.JPG" alt="Fotografie 11" onclick="openFullscreen(this)">
+            <img src="images/furry12.JPG" alt="Fotografie 12" onclick="openFullscreen(this)">
+            <img src="images/furry13.JPG" alt="Fotografie 13" onclick="openFullscreen(this)">
+            <img src="images/furry14.JPG" alt="Fotografie 14" onclick="openFullscreen(this)">
+        </div>
+
+    </div>
+
+    </main>
+
+    <div id="fullscreenOverlay" class="fullscreen-overlay" onclick="closeFullscreen()">
+        <img id="fullscreenImage" src="" alt="Zvětšená fotografie">
+    </div>
+
+    <footer>
+        <div id="noha">
+
+            <div class="footer-sloupec">
+                © VISION STUDIO 2026<br>
+                <img src="icons/email.png" alt="" class="footer-icon">
+                <a onclick="cislo('info@userkevins.com', event)">info@userkevins.com</a>
+            </div>
+
+            <div class="footer-sloupec">
+                <img src="icons/phone.png" alt="" class="footer-icon">
+                <a onclick="cislo('+420 752 992 539', event)">+420 752 992 539</a><br>
+
+                <img src="icons/location.png" alt="" class="footer-icon">
+                Reálná 111, Praha 9
+            </div>
+
+            <div class="footer-sloupec">
+                <a href="https://www.instagram.com/userkevins/" target="_blank">
+                <img src="icons/instagram.png" alt="" class="footer-icon">vision_studio</a>
+            </div>
+
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
